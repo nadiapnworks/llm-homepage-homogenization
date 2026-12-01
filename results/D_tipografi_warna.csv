@@ -1,0 +1,4 @@
+kelompok,halaman,font judul efektif,font isi efektif,font judul teratas,font isi teratas,judul serif,rasio skala,tema gelap,porsi netral,keluarga aksen efektif,area ter-mask,tinggi halaman (median)
+human,200,"50.6 [43.5, 57.0]","38.8 [32.8, 44.9]","arial (15), roboto (10), inter (7)","arial (15), roboto (13), lato (10)",0.1,2.14,0.18,0.81,"6.6 [5.6, 7.6]",0.302,2598
+claude,197,"6.1 [5.0, 7.2]","5.7 [4.7, 7.0]","iowan old style (69), georgia (59), system-ui (29)","system-ui (106), -apple-system (22), iowan old style (13)",0.7,3.9,0.28,0.79,"5.0 [4.4, 5.8]",0.055,6608
+gemini,99,"12.0 [12.0, 12.0]","4.4 [4.4, 4.4]","plus jakarta sans (23), inter (22), cormorant garamond (12)","plus jakarta sans (49), inter (31), jetbrains mono (3)",0.29,4.29,0.7,0.71,"9.6 [9.6, 9.6]",0.106,5491

@@ -1,0 +1,4 @@
+dimensi,n,2019,2022,Claude,pergeseran 2019→2022,p pergeseran,selisih AI (2022 - Claude),p selisih Claude,n Gemini,Gemini,selisih AI (2022 - Gemini),p selisih Gemini
+"tampilan (DINO, layar pertama)",141,0.568,0.594,0.398,0.026,0.2394,0.196,0.0005,70,0.368,0.216,0.0005
+layout (grid 12x8),141,0.353,0.357,0.121,0.004,0.6027,0.236,0.0005,70,0.192,0.155,0.0005
+warna (EMD CIELAB),141,30.017,32.808,30.944,2.792,0.1079,1.864,0.4713,70,40.174,-9.881,0.0005

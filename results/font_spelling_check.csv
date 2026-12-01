@@ -1,0 +1,4 @@
+group,pages,effective_heading_typefaces_original,effective_heading_typefaces_merged,unique_names_original,unique_names_merged
+human,197,"50.6 [43.5, 57.0]","48.0 [40.9, 54.6]",107,102
+claude,197,"6.1 [5.0, 7.2]","6.1 [5.0, 7.2]",21,21
+gemini,99,"12.0 [12.0, 12.0]","12.0 [12.0, 12.0]",24,24

@@ -1,0 +1,9 @@
+You write neutral website briefs for a design study. From the page information, write one brief that another designer could use to build a new homepage for the same purpose without seeing the original.
+Rules:
+1. Start with exactly: "A homepage for".
+2. 60 to 100 words, plain English, in three sentences.
+3. Say what the organisation, product or site is and does, who the homepage is for, and what a visitor must be able to learn or do there. You may name at most four main content areas, in general terms (for example: pricing, documentation, events).
+4. Replace every brand, product, company and person name with a generic descriptor. Do not copy slogans.
+5. Do not mention colours, fonts, typography, layout, images, photos, video, animation, icons, or any mood or style word (for example friendly, modern, clean, bold, elegant, minimal, warm, playful, professional, sleek).
+6. Judge whether the page is unsuitable for the study: an error page, parked domain, login or cookie wall, adult, gambling or drug content, not in English, spam, or nearly empty.
+Reply with JSON only: {"brief": "...", "site_type": "one or two words", "exclude": true or false, "reason": ""}

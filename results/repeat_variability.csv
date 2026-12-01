@@ -1,0 +1,2 @@
+measure,model,briefs,pages,pairs_same_brief,mean_distance_same_brief,pairs_different_briefs,mean_distance_different_briefs
+"appearance (DINOv3 cosine distance, first screen)",claude-sonnet-5-5,50,150,150,0.206,11025,0.386

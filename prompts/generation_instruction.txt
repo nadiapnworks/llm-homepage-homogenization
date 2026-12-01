@@ -1,0 +1,1 @@
+Build the homepage described in the brief. Return one complete HTML file that works when opened in a browser. Return only the HTML document, starting with <!DOCTYPE html>, with no explanation before or after it.

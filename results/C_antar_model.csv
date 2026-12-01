@@ -1,0 +1,10 @@
+dimensi,pasangan,jarak brief sama,jarak brief beda,p (brief sama lebih dekat)
+"tampilan (DINO, layar pertama)",human-claude,0.516,0.56,0.0002
+"tampilan (DINO, layar pertama)",human-gemini,0.536,0.572,0.0002
+"tampilan (DINO, layar pertama)",claude-gemini,0.325,0.425,0.0002
+layout (grid 12x8),human-claude,0.308,0.311,0.2605
+layout (grid 12x8),human-gemini,0.312,0.317,0.3375
+layout (grid 12x8),claude-gemini,0.143,0.173,0.0002
+warna (EMD CIELAB),human-claude,31.065,33.667,0.0284
+warna (EMD CIELAB),human-gemini,47.973,50.492,0.0562
+warna (EMD CIELAB),claude-gemini,44.256,50.222,0.0006
