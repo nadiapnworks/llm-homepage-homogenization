@@ -87,3 +87,18 @@ A Python dictionary for the 596 pages of condition P0, in the row order of `page
 | lab | 128 CIELAB pixel samples per page (128 × 3), used for the color EMD |
 | layout | 192 values per page: text and media coverage of a 12 × 8 grid |
 | typo | typography per page (heading_font, body_font, serif_heading, heading_differs, n_families, n_sizes, body_px, scale_ratio, bold_share); None for three pages without visible text |
+
+## results/derived/lab_unmasked_P0.pkl.gz
+A Python dictionary keyed by `notebook_index` (see `page_index_P0.csv`) for the 496 main pages: 128 CIELAB pixel samples (128 × 3) drawn only outside masked areas, or None for the one human page whose first screen is fully masked. Used for the "Color, unmasked" row of Table II.
+
+## results/revision/ (revised paper, December 2026)
+All files have English headers. Diversity is the mean pairwise distance; `ci_low`, `ci_high` are 95% bootstrap intervals (2,000 resamples, duplicated pages kept as weights).
+- `table2_diversity.csv`: `dimension`, `group`, `n`, `diversity`, `ci_low`, `ci_high` (Table II).
+- `table2_tests.csv`: human minus each model, permutation p (10,000 permutations) and Holm-adjusted p (over the six main tests; the unmasked color tests are adjusted over their own two tests).
+- `matched_sites.csv`: the 97 sites with all three versions; diversity with intervals per group, paired differences and paired permutation p, Holm-adjusted for the six human–model tests.
+- `color_by_theme.csv`: color diversity within light and within dark pages (dark = median L* below 50), difference from human pages with uncorrected permutation p; the last rows give the share of pairs that cross themes.
+- `cross_model.csv`: mean appearance distance between versions of the same brief (`same_brief`) and of different briefs, on the 97 sites.
+- `table4_generated_side.csv`: 2022 and generated diversity on the 141 time-control sites and the 70-site Gemini subset.
+- `H_rev_kontrol_waktu.csv`: Table IV as printed by `notebooks/revision_cell_IDEAHCI2027.py`; values are "estimate [95% interval]", `human` = 2022 pages, `p` from paired permutation tests (10,000 permutations).
+- `H_rev_2026.csv`: appearance diversity of 108 sites in 2019, 2022 and 2026, and the 2026 − 2022 difference.
+- `H_rev_panjang_halaman.csv`: page height per group (`median`, px) and the share of pages shorter than three (`lt3`) and six (`lt6`) screens of 1,080 px.
