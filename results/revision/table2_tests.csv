@@ -1,0 +1,9 @@
+dimension,comparison,difference,p,p_holm
+appearance,human - claude,0.210603,9.999e-05,0.00059994
+appearance,human - gemini,0.220319,9.999e-05,0.00059994
+layout,human - claude,0.2239,9.999e-05,0.00059994
+layout,human - gemini,0.157798,9.999e-05,0.00059994
+color,human - claude,0.534393,0.811819,0.811819
+color,human - gemini,-9.35282,9.999e-05,0.00059994
+color_unmasked,human - claude,3.19009,0.283972,0.283972
+color_unmasked,human - gemini,-6.23704,0.0208979,0.0417958

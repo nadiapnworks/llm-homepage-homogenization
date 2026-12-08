@@ -1,0 +1,16 @@
+sites,n,dimension,group,diversity,ci_low,ci_high
+all time-control sites,141,appearance,2022,0.594046,0.558072,0.629744
+all time-control sites,141,appearance,claude,0.39843,0.374144,0.423439
+all time-control sites,141,layout,2022,0.357225,0.334,0.379601
+all time-control sites,141,layout,claude,0.120901,0.107297,0.137187
+all time-control sites,141,color,2022,32.8084,29.2591,36.2842
+all time-control sites,141,color,claude,30.9442,26.5064,35.2845
+Gemini subset,70,appearance,2022,0.583946,0.535984,0.635309
+Gemini subset,70,appearance,claude,0.407243,0.371863,0.44591
+Gemini subset,70,appearance,gemini,0.367592,0.332879,0.402268
+Gemini subset,70,layout,2022,0.347182,0.313959,0.379088
+Gemini subset,70,layout,claude,0.119414,0.103394,0.139062
+Gemini subset,70,layout,gemini,0.192272,0.140977,0.24661
+Gemini subset,70,color,2022,30.2933,26.5801,34.419
+Gemini subset,70,color,claude,33.0104,26.3599,39.1067
+Gemini subset,70,color,gemini,40.1739,34.1372,44.7864

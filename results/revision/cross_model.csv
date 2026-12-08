@@ -1,0 +1,4 @@
+pair,sites,same_brief,different_briefs
+claude vs gemini,97,0.325098,0.425482
+human vs claude,97,0.516492,0.56034
+human vs gemini,97,0.535581,0.572427

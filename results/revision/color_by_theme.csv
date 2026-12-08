@@ -1,0 +1,10 @@
+theme,group,n,diversity,ci_low,ci_high,difference_vs_human,p_uncorrected
+light,human,164,23.8048,21.9157,25.8878,,
+light,claude,142,14.0548,12.3606,15.8679,9.74997,9.999e-05
+light,gemini,30,16.015,12.1837,19.814,7.78976,0.00369963
+dark,human,36,35.227,30.5479,40.173,,
+dark,claude,55,30.6995,28.4489,32.5675,4.52754,0.0330967
+dark,gemini,69,20.8476,16.9024,24.5392,14.3794,9.999e-05
+share of pairs crossing themes,human,200,0.296683,,,,
+share of pairs crossing themes,claude,197,0.404537,,,,
+share of pairs crossing themes,gemini,99,0.426716,,,,

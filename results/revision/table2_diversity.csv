@@ -1,0 +1,13 @@
+dimension,group,n,diversity,ci_low,ci_high
+appearance,human,200,0.602762,0.574577,0.63265
+appearance,claude,197,0.392159,0.370272,0.41369
+appearance,gemini,99,0.382443,0.350548,0.414913
+layout,human,200,0.355883,0.337092,0.37403
+layout,claude,197,0.131983,0.114763,0.151161
+layout,gemini,99,0.198085,0.155171,0.239551
+color,human,200,32.0307,29.1568,34.9564
+color,claude,197,31.4963,28.196,34.7612
+color,gemini,99,41.3835,37.2801,44.4289
+color_unmasked,human,199,35.9831,31.3103,40.2732
+color_unmasked,claude,197,32.793,29.1384,36.3858
+color_unmasked,gemini,99,42.2202,37.2264,45.9891
